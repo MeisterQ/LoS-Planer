@@ -2,7 +2,7 @@ SICHTLINIE – WINDOWS-VERSION
 
 Start
 1. Eine bereits laufende ältere Version über ihr Startfenster beenden.
-2. Sichtlinie-LoS-Planer-1.8.exe per Doppelklick starten.
+2. Sichtlinie-LoS-Planer-1.9.exe per Doppelklick starten.
 3. Der LoS-Planer öffnet sich im Standardbrowser.
 4. Das kleine Startfenster geöffnet lassen; es kann minimiert werden.
 5. Zum Beenden im Startfenster auf „Beenden“ klicken oder es schließen.
@@ -26,6 +26,19 @@ Speicher des verwendeten Browsers. Für die EXE wird ein eigener Port benutzt;
 die Planung der gehosteten Version wird nicht automatisch übernommen.
 
 Bedienung
+- Unter „Verbindungsmodus“ zwischen „Route · nacheinander“ und
+  „Stern · ein Mittelpunkt“ wählen. Im Sternmodus ist der erste ausgewählte
+  Ort der Mittelpunkt (★). Über „Mittelpunkt“ einen anderen ausgewählten
+  Ort zentral setzen. Jeder weitere Ort erhält eine eigene Verbindung vom
+  Mittelpunkt; Ziele werden nicht untereinander verbunden.
+- Im Sternmodus unter der Karte eine einzelne Verbindung für das Profil
+  auswählen. Auch Zielmarker, Kartenlinien und Verbindungskarten öffnen
+  das Einzelprofil. Die Gesamtprofilansicht steht im Routenmodus bereit.
+- Modus, Mittelpunkt und ausgewähltes Profil bleiben lokal gespeichert.
+  JSON-Sicherungen enthalten den Verbindungsmodus; alte Sicherungen
+  werden weiterhin als sequentielle Routen interpretiert.
+- Oben rechts über EN / DE zwischen Englisch und Deutsch umschalten.
+  Die Sprache bleibt gespeichert. Eigene Ortsnamen bleiben unverändert.
 - Beim Erstellen oder Bearbeiten eines Ortes den Höhenbezug wählen:
   Antennenhöhe über Gelände oder über MSL (mittlerer Meeresspiegel).
   Die Ortsliste und die Kartenmarker zeigen beide Höhen. Die Umrechnung
