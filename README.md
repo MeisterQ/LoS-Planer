@@ -2,6 +2,14 @@
 
 Grafisches Windows-Tool zur ersten Prüfung von Funk-Sichtverbindungen (Line of Sight). Standorte auf einer Karte setzen, benennen und zu einer Route verbinden. Das Höhenprofil zeigt Gelände, effektive Erdkrümmung, Sichtlinie und 60 % der ersten Fresnelzone für jeden Funkabschnitt.
 
+## Vorschau
+
+Beispielroute im Raum Bonn mit drei Standorten, Karte und durchgehendem Höhenprofil. Die Vorschauen lassen sich für die vollständige Ansicht anklicken.
+
+| Hellmodus | Darkmode |
+| --- | --- |
+| [<img src="los-planer-light.jpg" alt="LoS-Planer im Hellmodus mit Karte, Route und Höhenprofil" width="460">](los-planer-light.jpg) | [<img src="los-planer-dark.jpg" alt="LoS-Planer im Darkmode mit Karte, Route und Höhenprofil" width="460">](los-planer-dark.jpg) |
+
 ## Download und Start
 
 Die aktuelle Windows-Version liegt unter **[Releases](https://github.com/MeisterQ/LoS-Planer/releases/latest)**. Die ZIP-Datei herunterladen und entpacken; anschließend `Sichtlinie-LoS-Planer-1.7.exe` starten. Eine bereits laufende ältere Version vorher über deren Startfenster beenden.
