@@ -2,7 +2,7 @@ SICHTLINIE – WINDOWS-VERSION
 
 Start
 1. Eine bereits laufende ältere Version über ihr Startfenster beenden.
-2. Sichtlinie-LoS-Planer-1.7.exe per Doppelklick starten.
+2. Sichtlinie-LoS-Planer-1.8.exe per Doppelklick starten.
 3. Der LoS-Planer öffnet sich im Standardbrowser.
 4. Das kleine Startfenster geöffnet lassen; es kann minimiert werden.
 5. Zum Beenden im Startfenster auf „Beenden“ klicken oder es schließen.
@@ -26,6 +26,18 @@ Speicher des verwendeten Browsers. Für die EXE wird ein eigener Port benutzt;
 die Planung der gehosteten Version wird nicht automatisch übernommen.
 
 Bedienung
+- Beim Erstellen oder Bearbeiten eines Ortes den Höhenbezug wählen:
+  Antennenhöhe über Gelände oder über MSL (mittlerer Meeresspiegel).
+  Die Ortsliste und die Kartenmarker zeigen beide Höhen. Die Umrechnung
+  verwendet die Geländehöhe am Standort und benötigt Höhendaten aus dem Internet.
+  Bei einem Wechsel des Höhenbezugs wird der Wert automatisch umgerechnet.
+  Beim Verschieben bleibt der gewählte Bezug erhalten: MSL hält die absolute
+  Antennenhöhe fest, „über Gelände“ hält den Abstand zum Gelände fest.
+  „Bearbeiten“ öffnet die nachträgliche Änderung. Eine MSL-Höhe unter dem
+  Gelände oder mehr als 1.000 m darüber kann nicht gespeichert werden.
+  Vorhandene Orte und bisherige Sicherungen behalten ihren Geländebezug.
+  Die Höhenfelder/Schieberegler für Standort A/B bearbeiten weiterhin den
+  Abstand über Gelände; eine Änderung dort wählt den Geländebezug.
 - Oben zwischen Darkmode und Hellmodus wechseln. Die Auswahl wird lokal
   gespeichert; beim ersten Start gilt die Farbeinstellung des Systems.
 - Das Hinweisfenster im Profil folgt der Maus mit Abstand und wechselt
