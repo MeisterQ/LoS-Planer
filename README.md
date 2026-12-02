@@ -12,7 +12,7 @@ Beispielroute im Raum Bonn mit drei Standorten, Karte und durchgehendem Höhenpr
 
 ## Download und Start
 
-Die aktuelle Windows-Version liegt unter **[Releases](https://github.com/MeisterQ/LoS-Planer/releases/latest)**. Die ZIP-Datei herunterladen und entpacken; anschließend `Sichtlinie-LoS-Planer-1.9.exe` starten. Eine bereits laufende ältere Version vorher über deren Startfenster beenden.
+Die aktuelle Windows-Version liegt unter **[Releases](https://github.com/MeisterQ/LoS-Planer/releases/latest)**. Die ZIP-Datei herunterladen und entpacken; anschließend `Sichtlinie-LoS-Planer-1.8.exe` starten. Eine bereits laufende ältere Version vorher über deren Startfenster beenden.
 
 Die Oberfläche öffnet sich im Standardbrowser unter `http://127.0.0.1:41739/`. Das kleine Startfenster geöffnet lassen oder minimieren. Zum Beenden das Startfenster schließen. Der lokale Server ist nur auf diesem PC erreichbar.
 
@@ -22,9 +22,8 @@ Keine Installation, Administratorrechte oder Node.js erforderlich. Voraussetzung
 
 - Kleine Kartenmarker mit X für den genauen Standort und einstellbare Antennenhöhe über Gelände oder über MSL (mittlerer Meeresspiegel). Beide Werte werden am Ort angezeigt und sind über „Bearbeiten“ nachträglich änderbar.
 - Benannte Orte dauerhaft lokal speichern; Sicherungen als JSON exportieren und importieren.
-- Mehrere Orte sequentiell zu einer Route verbinden und mit ↑ / ↓ umordnen oder sternförmig von einem wählbaren Mittelpunkt aus verbinden.
-- Gesamtprofil der Route und Detailansicht einzelner Funkabschnitte. Im Sternmodus wird jede Verbindung einzeln unter der Karte ausgewählt.
-- Sprachumschaltung zwischen Deutsch und Englisch oben rechts; Auswahl bleibt gespeichert. Eigene Ortsnamen bleiben unverändert.
+- Mehrere Orte zu einer Route verbinden und mit ↑ / ↓ umordnen.
+- Gesamtprofil der Route und Detailansicht einzelner Funkabschnitte.
 - Erdkrümmung mit einstellbarer atmosphärischer Refraktion (k = 1, 4/3 oder 2/3).
 - Fresnelzone mit frei wählbarer Frequenz in MHz oder GHz; Standard 868 MHz.
 - Positionsanzeige auf der Karte beim Bewegen über das Profil; CSV-Export.
@@ -34,8 +33,8 @@ Keine Installation, Administratorrechte oder Node.js erforderlich. Voraussetzung
 
 1. „Neuen Ort setzen“ wählen, auf die Karte klicken, Name und Antennenhöhe eingeben und speichern. Unter „Höhenbezug“ zwischen Höhe über Gelände und Höhe über MSL wählen. Die Geländedaten liefern die Umrechnung; der gewählte Bezug bleibt beim Verschieben erhalten.
 2. Weitere Orte anlegen. Gespeicherte Marker anklicken oder in der Ortsliste anhaken.
-3. Unter „Verbindungsmodus“ die sequentielle Route oder den Stern wählen. Im Routenmodus mit ↑ und ↓ die Reihenfolge festlegen. Im Sternmodus ist der erste Ort der Mittelpunkt; über „Mittelpunkt“ kann ein anderer ausgewählter Ort zentral gesetzt werden.
-4. Im Routenmodus das Gesamtprofil oder eine Teilstrecke prüfen. Im Sternmodus über die Auswahl unter der Karte, einen Zielmarker oder eine Verbindungskarte das einzelne Profil öffnen.
+3. Unter „Meine Route“ mit ↑ und ↓ die Reihenfolge festlegen.
+4. Im Gesamtprofil den Verlauf prüfen; eine Teilstrecke für deren Detailprofil auswählen.
 5. Frequenz und Refraktion bei Bedarf anpassen. Regelmäßig eine Sicherung exportieren.
 
 Die vollständige Bedienung steht in [ANLEITUNG.txt](ANLEITUNG.txt), Änderungen in [CHANGELOG.md](CHANGELOG.md).

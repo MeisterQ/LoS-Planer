@@ -1,14 +1,5 @@
 # Änderungen
 
-## 1.9.0 — 02.12.2026
-
-- Sternmodus mit einem wählbaren Mittelpunkt und direkten Verbindungen zu mehreren Zielen.
-- Im Sternmodus auswählbare Einzelprofile unter der Karte; Profilwahl auch per Zielmarker, Kartenlinie oder Verbindungskarte.
-- Bisheriger sequentieller Routenmodus mit Gesamtprofil bleibt verfügbar.
-- Sprachschalter EN / DE oben rechts für Deutsch und Englisch; Auswahl bleibt gespeichert. Eigene Ortsnamen bleiben unverändert.
-- Verbindungsmodus, Mittelpunkt und aktive Verbindung werden lokal gespeichert und in JSON-Sicherungen übernommen. Alte Sicherungen behalten ihre sequentielle Bedeutung.
-- 30 automatisierte Prüfungen bestanden. Mittelpunktwechsel, Marker-Auswahl, Neustart und Sprachumschaltung wurden im Browser geprüft. Die lokale Testversion wurde vom Nutzer freigegeben.
-
 ## 1.8.0 — 02.12.2026
 
 - Höhenbezug beim Erstellen und Bearbeiten gespeicherter Orte wählbar: über MSL (mittlerer Meeresspiegel) oder über Gelände.
