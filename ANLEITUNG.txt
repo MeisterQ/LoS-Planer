@@ -1,0 +1,84 @@
+SICHTLINIE – WINDOWS-VERSION
+
+Start
+1. Eine bereits laufende ältere Version über ihr Startfenster beenden.
+2. Sichtlinie-LoS-Planer-1.7.exe per Doppelklick starten.
+3. Der LoS-Planer öffnet sich im Standardbrowser.
+4. Das kleine Startfenster geöffnet lassen; es kann minimiert werden.
+5. Zum Beenden im Startfenster auf „Beenden“ klicken oder es schließen.
+
+Die EXE enthält alle Programmdateien. Es sind keine Installation,
+keine Administratorrechte und kein Node.js erforderlich.
+Die EXE kann unabhängig von diesem Ordner an einen anderen Ort kopiert werden.
+Voraussetzung ist Windows mit .NET Framework 4.x (auf aktuellen
+Windows-10/11-Systemen in der Regel vorhanden).
+
+Lokale Adresse: http://127.0.0.1:41739/
+Der Server lauscht ausschließlich auf diesem PC, nicht im Netzwerk.
+Der Browser-Tab bleibt beim Beenden eventuell offen. Nach Beenden der EXE
+kann das Tool keine Dateien mehr vom lokalen Server nachladen.
+
+Internet
+Karten und Geländehöhen werden weiterhin aus dem Internet geladen.
+Diese Version ist daher lokal ausführbar, aber nicht vollständig offline.
+Die zuletzt verwendeten Standorte und Einstellungen bleiben im lokalen
+Speicher des verwendeten Browsers. Für die EXE wird ein eigener Port benutzt;
+die Planung der gehosteten Version wird nicht automatisch übernommen.
+
+Bedienung
+- Oben zwischen Darkmode und Hellmodus wechseln. Die Auswahl wird lokal
+  gespeichert; beim ersten Start gilt die Farbeinstellung des Systems.
+- Das Hinweisfenster im Profil folgt der Maus mit Abstand und wechselt
+  am rechten Rand nach links. Die aktuelle Zeigerposition bleibt sichtbar.
+- Die Karte steht direkt über dem Höhenprofil. Darunter folgen die
+  Kennzahlen und die Übersicht „Verbindung über Zwischenstandorte“.
+  Längere Erklärungen stehen unter „Hinweise & Profildaten“.
+- Ein roter Punkt markiert je Funkabschnitt die stärkste Überdeckung
+  der Sichtlinie durch das Gelände, einschließlich Erdkrümmung.
+  Die Erklärung unter dem Diagramm nennt die Entfernung und die
+  Überdeckung in Metern. Es kann weitere Hindernisse entlang der Strecke geben.
+- „Neuen Ort setzen“ wählen, auf die Karte klicken und einen Namen sowie
+  eine Antennenhöhe vergeben. Orte werden automatisch lokal im Browser
+  gespeichert und bleiben nach dem Schließen des Programms erhalten.
+- Gespeicherte Kartenmarker anklicken oder die Orte in der Liste anhaken,
+  um eine Route mit mehreren Standorten zusammenzustellen.
+- Die Auswahlreihenfolge bestimmt die Strecke. Mit „↑“ und „↓“
+  kann sie nachträglich geändert werden.
+- Jede Teilstrecke wird separat geprüft: grün = Sicht und Fresnel frei,
+  rot = Sicht blockiert, orange = Fresnelzone belegt, grau = ungeprüft.
+- Klick auf gespeicherte Marker zeigt den kompletten Verlauf im Geländeprofil:
+  alle Teilstrecken, durchgehende Kilometerachse und benannte Zwischenstandorte.
+- Für ein Detailprofil eine Teilstrecke anklicken oder „Aktive Teilstrecke“
+  wählen. Mit „Gesamte Route“ zur Übersicht zurückkehren.
+- Erdkrümmung, Sichtlinie und Fresnelzone gelten jeweils pro Funkabschnitt.
+  Höhenänderungen an einem Ort gelten auch für benachbarte Abschnitte.
+- Das Gesamtprofil kann als CSV exportiert werden. Bei fehlenden Höhendaten
+  zeigt es Lücken und erhält keine vollständige Freigabe.
+- Orte über „Bearbeiten“ umbenennen und ihre Daten ändern. Gespeicherte
+  Kartenmarker können auch direkt gezogen werden.
+- Regelmäßig „Sicherung exportieren“ verwenden. Die JSON-Datei kann über
+  „Sicherung importieren“ wieder geladen oder zwischen EXE und gehosteter
+  Browser-Version übertragen werden. Es gibt keine Cloud-Synchronisierung.
+- Die Speicherung ist an diesen Browser und http://127.0.0.1:41739/ gebunden.
+  Beim Löschen der Website-Daten gehen ungesicherte Orte verloren.
+- Zwei kleine Pins mit X markieren die genauen Standorte.
+- Marker ziehen oder „Auf Karte setzen“ wählen.
+- Antennenhöhe jeweils in Metern über dem lokalen Gelände eingeben.
+- Geländeprofil berücksichtigt Erdkrümmung und einstellbare Refraktion.
+- Frequenz legt die angezeigte Fresnelzone fest; CSV-Export ist möglich.
+- Frequenzeingabe wahlweise in MHz oder GHz; Standard ist 868 MHz.
+  Der Einheitenwechsel rechnet die vorhandene Frequenz automatisch um.
+  Die letzte Frequenz und ihre Einheit bleiben im Browser gespeichert.
+
+Grenzen
+Gebäude und Bäume sind nicht zuverlässig erfasst. Geländedaten können
+Fehler und Lücken enthalten. Die Anzeige dient einer ersten Vorprüfung.
+
+Veröffentlichung
+Diese lokal erzeugte EXE ist nicht digital signiert. Windows kann beim
+Start einer aus dem Internet heruntergeladenen Datei einen Hinweis anzeigen.
+
+Bereitstellung
+Dieses Paket enthält die fertige Anwendung und Dokumentation.
+Der Entwicklungsquellcode wird nicht mitgeliefert. Die im Programm
+benötigten Browserdateien bleiben technisch auslesbar.
