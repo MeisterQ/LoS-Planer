@@ -14,7 +14,7 @@ Beispielroute im Raum Bonn mit drei Standorten, Karte und durchgehendem Höhenpr
 
 ## Download und Start
 
-Die aktuelle Windows-Version liegt unter **[Releases](https://github.com/MeisterQ/LoS-Planer/releases/latest)**. Die ZIP-Datei herunterladen und entpacken; anschließend `Sichtlinie-LoS-Planer-1.9.exe` starten. Eine bereits laufende ältere Version vorher über deren Startfenster beenden.
+Die aktuelle Windows-Version liegt unter **[Releases](https://github.com/MeisterQ/LoS-Planer/releases/latest)**. Die ZIP-Datei herunterladen und entpacken; anschließend `Sichtlinie-LoS-Planer-1.10.exe` starten. Eine bereits laufende ältere Version vorher über deren Startfenster beenden.
 
 Die Oberfläche öffnet sich im Standardbrowser unter `http://127.0.0.1:41739/`. Das kleine Startfenster geöffnet lassen oder minimieren. Zum Beenden das Startfenster schließen. Der lokale Server ist nur auf diesem PC erreichbar.
 
@@ -31,6 +31,17 @@ Keine Installation, Administratorrechte oder Node.js erforderlich. Voraussetzung
 - Fresnelzone mit frei wählbarer Frequenz in MHz oder GHz; Standard 868 MHz.
 - Positionsanzeige auf der Karte beim Bewegen über das Profil; CSV-Export.
 - Umschaltbarer Darkmode für Oberfläche, Karte und Diagramm. Die Auswahl wird gespeichert; ohne eigene Auswahl gilt die Systemeinstellung.
+
+## Profilansichten ab Version 1.10
+
+Über **„Darstellung“** direkt über dem Diagramm zwischen zwei gleichwertigen Ansichten wechseln:
+
+- **Gelände über MSL** (Standard): Das Gelände zeigt seine tatsächlichen Höhen über dem mittleren Meeresspiegel. Der Funkpfad und die Fresnelzone werden um die effektive Erdwölbung nach unten verschoben. Die Senke des Funkpfads entsteht durch den Höhenbezug; sie ist keine maßstäbliche Flugbahn im Raum.
+- **Gelände mit Erdwölbung**: Das Gelände enthält die effektive Erdwölbung, während die Sichtlinie gerade bleibt. Diese Profilhöhen entsprechen entlang der Strecke nicht den tatsächlichen MSL-Höhen.
+
+In der MSL-Ansicht lässt sich über die Checkbox **„Referenz ohne Erdkrümmung“** in der Legende eine graue gestrichelte Gerade zwischen den Antennenspitzen einblenden. Sie lässt die Erdkrümmung weg und dient ausschließlich dem Vergleich. **Die Bewertung und die Fresnelzone beziehen sich weiterhin auf den berechneten farbigen Funkpfad.** Bei einer Route hat jeder Funkabschnitt seine eigene Referenzlinie.
+
+Am roten Punkt zeigt eine senkrechte Messlinie die stärkste Sichtblockade in Metern. Die Hinweisfenster unterscheiden Gelände, Funkpfad, Referenzhöhe und Erdwölbungskorrektur. Ansichts- und Referenzauswahl bleiben lokal gespeichert; beide Ansichten liefern denselben Sicht- und Fresnelabstand.
 
 ## Erste Planung
 
@@ -52,7 +63,7 @@ Gebäude und Vegetation werden nicht zuverlässig erfasst. Geländedaten können
 
 ## Speicherung und Daten
 
-Orte, Route, Frequenz und Farbauswahl bleiben im lokalen Speicher des verwendeten Browsers. Bei gelöschten Website-Daten gehen ungesicherte Einstellungen verloren. Andere Browser und die gehostete Browserfassung haben eigene Speicherbereiche. Zum Übertragen die JSON-Sicherung verwenden; es gibt keine Cloud-Synchronisierung.
+Orte, Route, Frequenz, Sprache, Profilansicht, Referenzlinie und Farbauswahl bleiben im lokalen Speicher des verwendeten Browsers. Bei gelöschten Website-Daten gehen ungesicherte Einstellungen verloren. Andere Browser und die gehostete Browserfassung haben eigene Speicherbereiche. Zum Übertragen die JSON-Sicherung verwenden; es gibt keine Cloud-Synchronisierung.
 
 Karten- und Höhendatenanbieter erhalten die Anfragen der benötigten Kacheln. Eigene Ortslisten und Sicherungen gehören nicht zu diesem Repository oder den Release-Dateien.
 
@@ -78,7 +89,7 @@ An example route near Bonn with three sites, a map and a continuous elevation pr
 
 ### Download and launch
 
-Download the latest Windows version from **[Releases](https://github.com/MeisterQ/LoS-Planer/releases/latest)**. Extract the ZIP file, then run `Sichtlinie-LoS-Planer-1.9.exe`. Close any older version using its launcher window first.
+Download the latest Windows version from **[Releases](https://github.com/MeisterQ/LoS-Planer/releases/latest)**. Extract the ZIP file, then run `Sichtlinie-LoS-Planer-1.10.exe`. Close any older version using its launcher window first.
 
 The interface opens in your default browser at `http://127.0.0.1:41739/`. Keep the small launcher window open or minimized. Close it to stop the application. The local server is accessible only from your own computer.
 
@@ -95,6 +106,17 @@ No installation, administrator privileges or Node.js required. Requires Windows 
 - Set the Fresnel-zone frequency in MHz or GHz; the default is 868 MHz.
 - Track the corresponding position on the map when hovering over the profile; export profile data as CSV.
 - Switch between light and dark mode for the interface, map and chart. Your choice is saved; otherwise, the system preference is used.
+
+### Profile views in version 1.10
+
+Use **Display** directly above the chart to switch between two equivalent views:
+
+- **Terrain above MSL** (default): Terrain retains its actual elevation above mean sea level. The radio path and Fresnel envelope are shifted down by the effective Earth bulge. The dip results from the elevation reference; it is not a to-scale trajectory in space.
+- **Terrain with Earth bulge**: Terrain includes effective Earth bulge while the line of sight stays straight. These profile heights do not represent actual MSL elevations along the path.
+
+In MSL view, the **Reference without Earth curvature** checkbox in the legend adds a grey dashed straight line between the antenna tips. It omits Earth curvature and is for comparison only. **The assessment and Fresnel zone still apply to the calculated coloured radio path.** Each radio link in a route has its own reference line.
+
+A vertical measurement line at the red dot shows the greatest obstruction in metres. Tooltips distinguish terrain, radio path, reference height and Earth bulge correction. View and reference preferences are saved locally; both views preserve the same line-of-sight and Fresnel clearance.
 
 ### Getting started
 
@@ -116,7 +138,7 @@ Buildings and vegetation are not reliably represented. Terrain data may contain 
 
 ### Storage and data
 
-Sites, routes, frequency and appearance settings are stored locally in the browser you use. Clearing website data removes settings that have not been backed up. Other browsers and the hosted browser version use separate storage. Use a JSON backup to transfer your data; there is no cloud synchronization.
+Sites, routes, frequency, language, profile-view, reference-line and appearance settings are stored locally in the browser you use. Clearing website data removes settings that have not been backed up. Other browsers and the hosted browser version use separate storage. Use a JSON backup to transfer your data; there is no cloud synchronization.
 
 Map and elevation providers receive requests for the required tiles. Your personal site lists and backups are not included in this repository or the release files.
 
