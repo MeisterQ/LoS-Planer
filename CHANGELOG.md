@@ -1,5 +1,24 @@
 # Änderungen
 
+## 1.10.0 — 05.12.2026
+
+- Reguläre Veröffentlichung der freigegebenen Profilansichten und Referenzlinie.
+- MSL-Ansicht als Standard: tatsächliche Geländehöhen und ein um die effektive Erdwölbung verschobener Funkpfad samt Fresnelzone.
+- Umschaltbare bisherige Ansicht mit aufgewölbtem Gelände und gerader Sichtlinie; Sicht- und Fresnelabstand bleiben identisch.
+- Einblendbare graue Referenzlinie ohne Erdkrümmung in der MSL-Ansicht. Sie dient ausschließlich dem Vergleich und ändert weder Bewertung noch Fresnelzone.
+- Referenz pro Funkabschnitt im Gesamtprofil sowie in Direkt- und Sternverbindungen; Ansicht und Referenzauswahl werden lokal gespeichert.
+- Senkrechte Messlinie am roten Punkt mit der stärksten Überdeckung in Metern. Klarere Achsen, Legenden und Hinweisfenster in Deutsch und Englisch.
+- 33 automatisierte Prüfungen bestanden; Ansichtswechsel, Referenz-Schalter, Speicherung, Gesamtprofil, Sternmodus, Sprache und Dunkelmodus im Browser geprüft. Windows-Start und eingebettete Dateien geprüft.
+
+## 1.9.0 — 02.12.2026
+
+- Sternmodus mit einem wählbaren Mittelpunkt und direkten Verbindungen zu mehreren Zielen.
+- Im Sternmodus auswählbare Einzelprofile unter der Karte; Profilwahl auch per Zielmarker, Kartenlinie oder Verbindungskarte.
+- Bisheriger sequentieller Routenmodus mit Gesamtprofil bleibt verfügbar.
+- Sprachschalter EN / DE oben rechts für Deutsch und Englisch; Auswahl bleibt gespeichert. Eigene Ortsnamen bleiben unverändert.
+- Verbindungsmodus, Mittelpunkt und aktive Verbindung werden lokal gespeichert und in JSON-Sicherungen übernommen. Alte Sicherungen behalten ihre sequentielle Bedeutung.
+- 30 automatisierte Prüfungen bestanden. Mittelpunktwechsel, Marker-Auswahl, Neustart und Sprachumschaltung wurden im Browser geprüft. Die lokale Testversion wurde vom Nutzer freigegeben.
+
 ## 1.8.0 — 02.12.2026
 
 - Höhenbezug beim Erstellen und Bearbeiten gespeicherter Orte wählbar: über MSL (mittlerer Meeresspiegel) oder über Gelände.
